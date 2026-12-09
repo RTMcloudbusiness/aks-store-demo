@@ -16,7 +16,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@azure/identity": "^4.13.1",
+    "@azure/identity": "^4.14.1",
     "@azure/service-bus": "^7.9.5",
     "@fastify/autoload": "^6.3.1",
     "@fastify/cors": "^11.2.0",
@@ -28,7 +28,7 @@
     "rhea": "^3.0.0"
   },
   "devDependencies": {
-    "tap": "^21.6.2"
+    "tap": "^21.8.1"
   },
   "tap": {
     "allow-incomplete-coverage": true
